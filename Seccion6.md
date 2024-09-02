@@ -11,9 +11,9 @@
 
 **Horas dedicadas:** x horas.
 
-**Retos enfrentados:** 
+**Retos enfrentados:** x
 
-**Soluciones propuestas:** 
+**Soluciones propuestas:** x
 
 ---
 
@@ -26,9 +26,10 @@
 
 **Horas dedicadas:** x horas.
 
-**Retos enfrentados:** 
+**Retos enfrentados:** x
 
-**Soluciones propuestas:** 
+**Soluciones propuestas:** x
+
 ---
 
 ### 3. Estudiante3: Líder de Negocio y Líder de Proyecto
