@@ -1,0 +1,59 @@
+# Sección 6: Trabajo en Equipo
+
+## Roles y tareas realizadas por cada integrante:
+
+### 1. Estudiante1: Líder de Datos
+
+**Tareas realizadas:**
+- Gestión y preparación de los datos del proyecto.
+- Realizó el perfilamiento y análisis de la calidad de los datos.
+- Coordinó la preparación y transformación de los datos para su uso en los algoritmos seleccionados.
+
+**Horas dedicadas:** x horas.
+
+**Retos enfrentados:** 
+
+**Soluciones propuestas:** 
+
+---
+
+### 2. Estudiante2: Líder de Analítica
+
+**Tareas realizadas:**
+- Supervisión y verificación de la calidad del análisis realizado.
+- Desarrollo y evaluación de modelos analíticos utilizando tres algoritmos diferentes.
+- Presentación de resultados y métricas de desempeño para la selección del mejor modelo.
+
+**Horas dedicadas:** x horas.
+
+**Retos enfrentados:** 
+
+**Soluciones propuestas:** 
+---
+
+### 3. Estudiante3: Líder de Negocio y Líder de Proyecto
+
+**Tareas realizadas:**
+- Alineación del proyecto con los objetivos estratégicos del UNFPA.
+- Coordinación de reuniones y gestión del cronograma del proyecto.
+- Documentación y comunicación con el resto del equipo y stakeholders.
+- Subida de entregables al repositorio y gestión del contenido en la wiki.
+
+**Horas dedicadas:** x horas.
+
+**Retos enfrentados:** Asegurar que todas las tareas del equipo se completaran a tiempo y que el proyecto mantuviera un enfoque alineado con los objetivos del negocio.
+
+**Soluciones propuestas:** Establecimiento de un cronograma detallado y reuniones regulares de seguimiento.
+
+---
+
+## Distribución de Puntos:
+
+- **Estudiante1:** x puntos
+- **Estudiante2:** x puntos
+- **Estudiante3:** x puntos
+
+---
+
+## Reflexión:
+
