@@ -11,9 +11,9 @@
 
 **Horas dedicadas:** x horas.
 
-**Retos enfrentados:** x
+**Retos enfrentados:** Algunos retos enfrentados fueron de como procesar correctamente los datos textuales para que se puideran utizar en los diferentes algoritmos. 
 
-**Soluciones propuestas:** x
+**Soluciones propuestas:** La solucion propuesta fue seguir diferentes pasos como la limpieza de los datos y la vectorización de estos para que funcionaran en los algoritmos. 
 
 ---
 
@@ -26,12 +26,10 @@
 
 **Horas dedicadas:** x horas.
 
-**Retos enfrentados:** x
+**Retos enfrentados:** Al momento de escoger los diferentes algoritmos no se sabia cuales eran mejor y como lograr encontrar soluciones que permitieran unas mejores metricas. 
 
-**Soluciones propuestas:** x
-
+**Soluciones propuestas:** Se decidio que la mejor manera era probar con los diferentes algortmos aprendidos en clase, esto nos llevo a implementar KNN, Naive Bayes, Random Forest y una red neuronal. Tambien se implemento Xgboost. 
 ---
-
 ### 3. Estudiante3: Líder de Negocio y Líder de Proyecto
 
 **Tareas realizadas:**
