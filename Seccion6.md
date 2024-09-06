@@ -29,6 +29,7 @@
 **Retos enfrentados:** Al momento de escoger los diferentes algoritmos no se sabia cuales eran mejor y como lograr encontrar soluciones que permitieran unas mejores metricas. 
 
 **Soluciones propuestas:** Se decidio que la mejor manera era probar con los diferentes algortmos aprendidos en clase, esto nos llevo a implementar KNN, Naive Bayes, Random Forest y una red neuronal. Tambien se implemento Xgboost. 
+
 ---
 ### 3. Estudiante3: Líder de Negocio y Líder de Proyecto
 
